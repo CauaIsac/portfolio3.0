@@ -1,0 +1,397 @@
+@charset "UTF-8";
+
+
+:root {
+    /* Tons de roxo escuro */
+    --roxo-principal: #4B0082; /* índigo */
+    --roxo-escuro-1: #3a0069;
+    --roxo-escuro-2: #2d0054;
+    --roxo-escuro-3: #1f003d;
+    --roxo-escuro-4: #140029;
+
+    /* Tons de roxo intermediário */
+    --roxo-medio-1: #6a0dad;
+    --roxo-medio-2: #7d3fc5;
+    --roxo-medio-3: #9370DB; /* medium purple */
+
+    /* Preto e variações */
+    --preto: #000000;
+    --cinza-escuro: #1a1a1a;
+    --cinza-medio: #333333;
+
+    /* Cores de apoio */
+    --branco: #ffffff;
+    --cinza-claro: #cccccc;
+  }
+
+  
+
+*{
+    margin: 0;
+    padding: 0;
+    /* display: flexbox; */
+}
+
+html{
+    scroll-behavior: smooth; 
+}
+
+body{
+    background-color: var(--roxo-escuro-4);
+    color: white;
+    
+}
+
+
+/* SECTION HEADER */
+header{
+    background-color: var(--roxo-escuro-3);
+}
+
+.name__container{
+    padding: 7px;
+    text-align: center;
+    color: var(--branco);
+}
+
+.live__container{
+    color: var(--branco);
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+header a{
+    color: var(--cinza-claro);
+    text-decoration: none;
+    display: inline-block;
+}
+
+header a:hover{
+    color: var(--branco);
+    transform: scale(1.05);
+    transition: 0.25s;
+
+}
+
+header div ul{
+    list-style-type: none;
+    
+}
+
+header div ul li{
+    display: inline-block;
+    padding: 0 25px;
+    
+}
+
+.nav__menu{
+    text-align: center;
+    
+}
+
+.btn__contato{
+       padding: 10px 15px;
+       font-weight: 600;
+       border-style: none;
+       border-radius: 10px;
+       background-color: var(--roxo-medio-2);
+       color: var(--branco);
+}
+
+.btn__contato:hover{
+    box-shadow: 0px 0px 18px var(--roxo-medio-3);
+    transform: scale(1.05);
+    transition: 0.25s;
+    cursor: pointer;
+}
+
+.div__tema{
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    
+}
+
+.img__tema:hover{
+    cursor: pointer;
+}
+
+
+/*Inicio main*/
+
+.div__foto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+/* .img__pessoal{
+    
+    
+} */
+
+.div__intro{
+    text-align: center;
+}
+
+.h1__principal{
+    font-size: 38px;  
+    text-align: center; 
+    text-shadow: 1px 4px 6px var(--roxo-medio-3); 
+    padding: 15px;
+}
+
+.p__intro{
+    background-color: var(--roxo-escuro-2);
+    border-radius: 20px;
+    margin: 20px;
+    line-height: 1.5;
+    text-align: justify;
+    padding: 20px ;
+    font-size: 15px;
+    
+}
+span{
+  color: #7d3fc5; 
+}
+
+/* .skills__section{
+    
+   
+} */
+
+.div__img-skill{
+    width: 100%;
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.img__skill:hover{
+    transform: scale(1.10);
+    transition: .3s;
+}
+
+/* SECAO PORTFOLIO */
+
+.projetos__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px;
+  }
+  
+  .card__projeto {
+    background-color: var(--roxo-escuro-3);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .card__projeto:hover {
+    transform: scale(1.05);
+  }
+  
+  .img__projeto {
+    width: 100%;
+    height: 200px;
+    object-fit: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  
+  .card__projeto h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: var(--roxo-medio-3);
+  }
+  
+  .card__projeto p {
+    font-size: 14px;
+    color: var(--cinza-claro);
+    margin-bottom: 15px;
+  }
+  
+  .card__projeto a {
+    background-color: var(--roxo-medio-2);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s;
+  }
+  
+  .card__projeto a:hover {
+    background-color: var(--roxo-medio-1);
+  }
+
+  /* SECTION CONTATO */
+
+  .contato__section {
+    padding: 60px 20px;
+    background-color: var(--roxo-escuro-3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin: 40px;
+    border-radius: 10px;
+  }
+  
+  .form__contato {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .form__contato input,
+  .form__contato textarea {
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--branco);
+    color: var(--preto);
+  }
+  
+  .form__contato input::placeholder,
+  .form__contato textarea::placeholder {
+    color: var(--cinza-medio);
+  }
+  
+  .form__contato input:focus,
+  .form__contato textarea:focus {
+    outline: 3px solid var(--roxo-medio-3);
+  }
+  
+  .form__contato button {
+    align-self: flex-end;
+  }
+
+  /* SECTION FOOTER */
+
+  .footer {
+    background-color: var(--roxo-escuro-3);
+    color: var(--cinza-claro);
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 14px;
+  }
+  
+  .footer__container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .footer__links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-top: 10px;
+  }
+  
+  .footer__links li a {
+    color: var(--cinza-claro);
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .footer__links li a:hover {
+    color: var(--branco);
+    text-shadow: 0px 0px 8px var(--roxo-medio-2);
+  }
+
+
+/* ========== TELAS GRANDES (acima de 1024px) ========== */
+@media (min-width: 1025px) {
+
+  .about__section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+  }
+
+  .p__intro {
+    font-size: 16px;
+    margin: 20px ;
+    max-width: 560px;
+  }
+}
+
+/* ===================== MODO CLARO ===================== */
+body.light-theme {
+  background-color: var(--branco);
+  color: var(--branco);
+}
+
+/* Variáveis para o modo claro */
+:root.light-theme {
+  
+
+  --preto: #000000;
+  --cinza-escuro: #444444;
+  --cinza-medio: #777777;
+
+  --branco: #ffffff;
+  --cinza-claro: #cccccc;
+}
+
+/* Ajustes de componentes no modo claro */
+body.light-theme .p__intro {
+  background-color: var(--cinza-claro);
+  color: var(--preto);
+}
+
+body.light-theme .card__projeto {
+  background-color: var(--branco);
+  box-shadow: 6px 12px 15px var(--roxo-medio-3);
+}
+
+body.light-theme .contato__section {
+  background-color: var(--roxo-escuro-1);
+  box-shadow: 6px 12px 15px var(--roxo-medio-3);
+}
+
+body.light-theme .contato__section input{
+  border: 1px solid var(--roxo-medio-1);
+  box-shadow: 3px 6px 15px var(--roxo-medio-3);
+}
+
+body.light-theme .contato__section textarea{
+  border: 1px solid var(--roxo-medio-1);
+  box-shadow: 3px 6px 15px var(--roxo-medio-3);
+}
+
+body.light-theme .footer {
+  background-color: var(--roxo-escuro-1);
+  color: var(--cinza-claro);
+}
+
+body.light-theme header {
+  background-color: var(--roxo-escuro-1);
+}
+
+body.light-theme header a {
+  color: var(--cinza-claro);
+}
+
+body.light-theme header a:hover {
+  color: var(--branco);
+}
+
+body.light-theme header .btn__contato{
+  color: var(--branco);
+}
